@@ -268,6 +268,16 @@ svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(-
 .phero{border-bottom:1px solid #e7e3dc}
 .feat{background:#f7f8f7}
 #policy{background:#0c3b2c}
+
+/* ---- data and code, PhD students ---- */
+.dc{border-top:1px solid var(--rule)}
+.dc-row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;padding:22px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.dc-row h3{font-size:21px;margin:0 0 6px}
+.dc-row p{margin:0 0 10px;max-width:68ch}
+.dc-row p:last-child{margin-bottom:0}
+.dc-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px !important}
+@media (max-width:980px){.dc-row{grid-template-columns:140px minmax(0,1fr)}}
+@media (max-width:720px){.dc-row{grid-template-columns:1fr;gap:8px}}
 </style>
 </head>
 <body>
@@ -278,9 +288,11 @@ svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(-
     <nav aria-label="Sections">
       <a href="#research">Research</a>
       <a href="#working-papers">Working papers</a>
-      <a href="#policy">Policy impact</a>
+      <a href="#policy">Policy</a>
+      <a href="#data">Data</a>
       <a href="#teaching">Teaching</a>
-      <a class="cvlink" href="cv.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      <a href="#students">Students</a>
+      <a class="cvlink" href="cv.pdf" target="_blank" rel="noopener">CV</a>
       <a href="#outside">Outside</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -714,10 +726,40 @@ svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(-
   </div>
 </section>
 
-<section id="teaching">
+<section id="data">
   <div class="wrap">
     <div class="sec-head">
       <div class="sec-no">Section 4</div>
+      <div>
+        <h2>Data and code</h2>
+        <p class="sec-note">Data, code, and replication files from my papers. I am adding to this list. If you need something that is not here, please <a href="mailto:edegeorge@miami.edu">email me</a>.</p>
+      </div>
+    </div>
+    <div class="dc">
+      <div class="dc-row">
+        <div class="sec-no">Journal of Accounting Research, 2022</div>
+        <div>
+          <h3>Initial coin offerings: datasheet, code, and identifiers</h3>
+          <p>From &ldquo;The Role of Disclosure and Information Intermediaries in an Unregulated Capital Market: Evidence from Initial Coin Offerings&rdquo; with Thomas Bourveau, Atif Ellahie, and Daniele Macciocchi. The files are hosted by the journal and are for academic research. Please cite the paper if you use them.</p>
+          <p class="dc-links"><a class="btn solid" href="https://www.chicagobooth.edu/-/media/research/arc/docs/journal/online-supplements/bdem-datasheet-code-and-identifiers.zip" target="_blank" rel="noopener">Datasheet, code, and identifiers (zip)</a> <a class="btn" href="https://www.chicagobooth.edu/-/media/research/arc/docs/journal/online-supplements/bdem-online-appendix.pdf" target="_blank" rel="noopener">Online appendix (PDF)</a></p>
+        </div>
+      </div>
+      <div class="dc-row">
+        <div class="sec-no">Management Science, 2026</div>
+        <div>
+          <h3>Bank tail risk comovement: replication files</h3>
+          <p>From &ldquo;Institutional Ownership and Tail Risk Comovement in Banks&rdquo; with Nayana Reiter, Christina Synn, and Chris Williams. The replication files are hosted by the journal.</p>
+          <p class="dc-links"><a class="btn solid" href="https://pubsonline.informs.org/doi/suppl/10.1287/mnsc.2023.02522" target="_blank" rel="noopener">Replication files at the journal</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="teaching">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-no">Section 5</div>
       <div><h2>Teaching and service</h2></div>
     </div>
     <div class="trio">
@@ -750,10 +792,45 @@ svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(-
   </div>
 </section>
 
+<section id="students">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-no">Section 6</div>
+      <div>
+        <h2>PhD students</h2>
+        <p class="sec-note">Doctoral students in accounting at Miami whose dissertation committees I have served on.</p>
+      </div>
+    </div>
+    <div class="dc">
+      <div class="dc-row">
+        <div class="sec-no">PhD 2024</div>
+        <div>
+          <h3><a href="https://business.rice.edu/person/anthony-joffre" target="_blank" rel="noopener">Anthony Joffre</a></h3>
+          <p>Dissertation co-chair. Anthony is now an Assistant Professor of Accounting at Rice University, and we continue to work together on two papers.</p>
+        </div>
+      </div>
+      <div class="dc-row">
+        <div class="sec-no">Expected 2027</div>
+        <div>
+          <h3>Oussema El Ajel</h3>
+          <p>Committee member.</p>
+        </div>
+      </div>
+      <div class="dc-row">
+        <div class="sec-no">Expected 2027</div>
+        <div>
+          <h3>John Daryl Barber</h3>
+          <p>Committee member.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="outside">
   <div class="wrap">
     <div class="sec-head">
-      <div class="sec-no">Section 5</div>
+      <div class="sec-no">Section 7</div>
       <div>
         <h2>Outside the office</h2>
         <p class="sec-note">With co-authors, colleagues, friends, and family.</p>
@@ -772,7 +849,7 @@ svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(-
 <section id="contact">
   <div class="wrap">
     <div class="sec-head">
-      <div class="sec-no">Section 6</div>
+      <div class="sec-no">Section 8</div>
       <div><h2>Contact</h2></div>
     </div>
     <div class="policy">
