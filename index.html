@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Emmanuel T. De George | Associate Professor of Accounting, University of Miami</title>
 <meta name="description" content="Emmanuel T. De George is an Associate Professor of Accounting at the University of Miami Business School. His research examines how disclosure, verification, and information intermediaries shape capital formation and risk.">
@@ -23,15 +24,12 @@
 /* Layout idea: the page reads like a journal article. A narrow meta rail on the left of each
    paper, the takeaway in the middle, and a numbered exhibit on the right drawn in one house style. */
 :root{
+  color-scheme:light;
   --paper:#ffffff; --card:#fbfaf8; --ink:#2a211b; --green:#1f5a43; --muted:#665d55; --rule:#e7e3dc; --accent:#d45c16; --wash:#f6f4f0;
   --display:"Source Serif 4",Georgia,"Times New Roman",serif;
   --body:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
   --mono:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){ --paper:#1b1512; --card:#241c17; --ink:#f3eadf; --green:#8fd0ad; --muted:#b9a999; --rule:#3b2f27; --accent:#ff9550; --wash:#2c221c; color-scheme:dark; }
-}
-:root[data-theme="dark"]{ --paper:#1b1512; --card:#241c17; --ink:#f3eadf; --green:#8fd0ad; --muted:#b9a999; --rule:#3b2f27; --accent:#ff9550; --wash:#2c221c; color-scheme:dark; }
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -168,8 +166,6 @@ footer{padding:28px 0 48px;font-family:var(--mono);font-size:14px;color:var(--mu
 
 /* ---- bold layer: colour bands, featured tiles, paper pages ---- */
 :root{--band:#0c3b2c;--band-ink:#ffffff;--band-soft:rgba(255,255,255,.80);--band-line:rgba(255,255,255,.22);--band-accent:#ff8f45;--dark:#2a211b}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--band:#0e3024;--dark:#100c0a}}
-:root[data-theme="dark"]{--band:#0e3024;--dark:#100c0a}
 .bar{background:var(--band);border-bottom:0}
 .bar .wrap{align-items:center;padding-top:12px;padding-bottom:12px}
 .name{color:var(--band-ink);font-size:22px;letter-spacing:.01em}
