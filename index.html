@@ -23,7 +23,7 @@
 /* Layout idea: the page reads like a journal article. A narrow meta rail on the left of each
    paper, the takeaway in the middle, and a numbered exhibit on the right drawn in one house style. */
 :root{
-  --paper:#fbf6ee; --card:#fffdf9; --ink:#2a211b; --green:#1f5a43; --muted:#6c5f54; --rule:#e4d8c8; --accent:#d45c16; --wash:#f4eadb;
+  --paper:#ffffff; --card:#fbfaf8; --ink:#2a211b; --green:#1f5a43; --muted:#665d55; --rule:#e7e3dc; --accent:#d45c16; --wash:#f6f4f0;
   --display:"Source Serif 4",Georgia,"Times New Roman",serif;
   --body:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
   --mono:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
@@ -167,7 +167,7 @@ footer{padding:28px 0 48px;font-family:var(--mono);font-size:14px;color:var(--mu
 }
 
 /* ---- bold layer: colour bands, featured tiles, paper pages ---- */
-:root{--band:#0c3b2c;--band-ink:#fbf6ee;--band-soft:rgba(251,246,238,.78);--band-line:rgba(251,246,238,.22);--band-accent:#ff8f45;--dark:#2a211b}
+:root{--band:#0c3b2c;--band-ink:#ffffff;--band-soft:rgba(255,255,255,.80);--band-line:rgba(255,255,255,.22);--band-accent:#ff8f45;--dark:#2a211b}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--band:#0e3024;--dark:#100c0a}}
 :root[data-theme="dark"]{--band:#0e3024;--dark:#100c0a}
 .bar{background:var(--band);border-bottom:0}
@@ -211,7 +211,7 @@ section,.feat{scroll-margin-top:64px}
 #policy .tl{border-left-color:var(--band-line)}
 #policy .tl li::before{background:var(--dark);border-color:var(--band-soft)}
 #policy .tl li.key::before{background:var(--band-accent);border-color:var(--band-accent)}
-#policy blockquote{background:rgba(251,246,238,.08);border-left-color:var(--band-accent);font-size:20px}
+#policy blockquote{background:rgba(255,255,255,.08);border-left-color:var(--band-accent);font-size:20px}
 .links a.pp,.btn{display:inline-block;font-family:var(--body);font-weight:600;font-size:15px;text-decoration:none;padding:6px 15px;border-radius:999px;border:1px solid var(--ink);color:var(--ink)}
 .links a.pp{background:var(--green);border-color:var(--green);color:var(--paper)}
 .links a.pp:hover,.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
@@ -245,6 +245,15 @@ section,.feat{scroll-margin-top:64px}
 .kf p{margin:0;font-size:16.5px;line-height:1.5}
 .pfig{background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:20px 22px;margin-bottom:18px}
 .pfig h5{font-family:var(--display);font-weight:650;font-size:20px;margin:0 0 14px}
+
+svg .b{font-weight:700} svg .mid{text-anchor:middle} svg .end{text-anchor:end} svg .wht{fill:#fff} svg .tacc{fill:var(--accent)} svg .tgrn{fill:var(--green)} svg .tmut{fill:#b9b2a8} svg .tink{fill:var(--ink)}
+svg .big{font-size:24px} svg .lgrn{stroke:var(--green);stroke-width:2.5;fill:none;stroke-linecap:round} svg .lgrn2{stroke:var(--green);stroke-width:2;fill:none;stroke-linecap:round}
+svg .thin{stroke:var(--muted);stroke-width:1;fill:none} svg .thin2{stroke:#b9b2a8;stroke-width:2;fill:none} svg .axd2{stroke:var(--ink);stroke-width:2.5;stroke-linecap:round}
+svg .link{stroke:var(--accent);stroke-width:1;opacity:.55} svg .inst{fill:var(--card);stroke:var(--accent);stroke-width:2.5}
+svg .coin{fill:#f4c58f;stroke:var(--accent);stroke-width:1.5} svg .pan{stroke:var(--ink);stroke-width:1} svg .grnl{fill:#cfe3d8} svg .accl{fill:#f8d6bf}
+svg .medal{fill:#fdf1e7;stroke:var(--accent);stroke-width:3} svg .area{fill:#f8d6bf;opacity:.55} svg .lite{fill:#d9d3c9}
+svg .water{fill:#e3eef0} svg .wave{stroke:#7fa9b3;stroke-width:1.5;fill:none} svg .ice{fill:#fff;stroke:var(--ink);stroke-width:1.2;stroke-linejoin:round} svg .iceu{fill:var(--accent);opacity:.92}
+svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(--accent);stroke-width:2;fill:none}
 .pfig .exhibit{border:0;border-top:0;padding:0;background:transparent;max-width:560px}
 .pfig .exhibit.mapfig{max-width:none;margin-top:0}
 .flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:10px}
@@ -349,15 +358,17 @@ section,.feat{scroll-margin-top:64px}
         <p class="facts">4,321 M&amp;A deals by U.S. public acquirers · 2004 to 2020</p>
       </div>
       <figure class="exhibit">
-        <p class="fig-title">Effect of a one standard deviation increase in the absolute announcement return</p>
-        <svg viewBox="0 0 340 200" role="img" aria-label="Bar chart. A one standard deviation increase in the absolute announcement return corresponds to 6.6 percent for idiosyncratic volatility, 2.5 percent for restructuring actions, 3.9 percent for expansionary actions, and 5.9 percent for loan spreads.">
-          <line class="axd" x1="20" y1="8" x2="20" y2="190"/>
-          <rect class="acc" x="20" y="12" width="226.4" height="20"/><text class="numacc" x="254" y="28">6.6%</text><text class="lab" x="20" y="46">Idiosyncratic return volatility</text>
-          <rect class="acc" x="20" y="58" width="85.8" height="20"/><text class="numacc" x="114" y="74">2.5%</text><text class="lab" x="20" y="92">Restructuring actions</text>
-          <rect class="acc" x="20" y="104" width="133.8" height="20"/><text class="numacc" x="162" y="120">3.9%</text><text class="lab" x="20" y="138">Expansionary actions</text>
-          <rect class="grn" x="20" y="150" width="202.4" height="20"/><text class="num" x="230" y="166">5.9%</text><text class="lab" x="20" y="184">Interest spreads on new loans</text>
+        <p class="fig-title">A bigger market reaction, good or bad, is followed by more risk-taking</p>
+        <svg viewBox="0 0 340 212" role="img" aria-label="Illustration. Risk-taking after a deal rises with the size of the stock market reaction to the announcement, whether the reaction is negative or positive. A one standard deviation increase in the absolute announcement return corresponds to 6.6 percent higher return volatility and 5.9 percent higher loan spreads.">
+<text class="lab b" x="30" y="16">Risk-taking after the deal</text>
+<line class="axd" x1="30" y1="150" x2="310" y2="150"/><line class="lmut" x1="170" y1="30" x2="170" y2="150"/>
+<path class="lacc" d="M42,40 L170,138 L298,40"/>
+<circle class="acc" cx="42" cy="40" r="4"/><circle class="acc" cx="298" cy="40" r="4"/><circle class="grn" cx="170" cy="138" r="4"/>
+<text x="30" y="166">Market reacts badly</text><text class="end" x="310" y="166">Market reacts well</text><text class="mid" x="170" y="166">0</text>
+<text class="numacc" x="30" y="200">+6.6%</text><text class="lab" x="84" y="200">return volatility</text>
+<text class="num" x="190" y="200">+5.9%</text><text class="lab" x="244" y="200">loan spreads</text>
         </svg>
-        <figcaption><b>Figure 1.</b> Percent of the within-fixed-effect standard deviation of each outcome.</figcaption>
+        <figcaption><b>Figure 1.</b> Illustration, not drawn to scale. Numbers are for a one standard deviation increase in the absolute announcement return.</figcaption>
       </figure>
     </article>
 
@@ -371,16 +382,19 @@ section,.feat{scroll-margin-top:64px}
         <div class="links"><a href="https://doi.org/10.1287/mnsc.2023.02522">Journal</a><a href="https://clsbluesky.law.columbia.edu/2019/08/09/are-institutional-shareholders-friends-or-foes-of-banks/">Columbia Law School Blue Sky Blog</a></div>
       </div>
       <figure class="exhibit">
-        <p class="fig-title">Increase in tail risk comovement for a one standard deviation increase in institutional ownership</p>
-        <svg viewBox="0 0 340 120" role="img" aria-label="Range chart from 8.7 percent to 14 percent, relative to sample means.">
-          <line class="axd" x1="30" y1="80" x2="310" y2="80"/>
-          <line class="ax" x1="30" y1="74" x2="30" y2="86"/><line class="ax" x1="123.3" y1="74" x2="123.3" y2="86"/><line class="ax" x1="216.7" y1="74" x2="216.7" y2="86"/><line class="ax" x1="310" y1="74" x2="310" y2="86"/>
-          <rect class="acc" x="192.4" y="50" width="98.9" height="30"/>
-          <text class="numacc" x="192.4" y="40" text-anchor="middle">+8.7%</text>
-          <text class="numacc" x="291.3" y="40" text-anchor="middle">+14%</text>
-          <text x="30" y="102" text-anchor="middle">0</text><text x="123.3" y="102" text-anchor="middle">5%</text><text x="216.7" y="102" text-anchor="middle">10%</text><text x="310" y="102" text-anchor="middle">15%</text>
+        <p class="fig-title">Banks with more institutional ownership fall together in bad times</p>
+        <svg viewBox="0 0 340 214" role="img" aria-label="Illustration. With low institutional ownership, banks have few common owners and bad days stay separate. With high institutional ownership, banks share many owners and fall together. A one standard deviation increase in institutional ownership is associated with 8.7 to 14 percent higher tail risk comovement.">
+<text class="lab b mid" x="88" y="16">Low ownership</text><text class="lab b mid" x="250" y="16">High ownership</text>
+<line class="ax" x1="170" y1="8" x2="170" y2="168"/>
+<line class="thin" x1="88" y1="58" x2="70" y2="110"/><line class="thin" x1="88" y1="58" x2="105" y2="110"/><circle class="inst" cx="88" cy="50" r="9"/><text class="mid" x="88" y="34">Institution</text>
+<line class="link" x1="215" y1="58" x2="195" y2="110"/><line class="link" x1="215" y1="58" x2="232" y2="110"/><line class="link" x1="215" y1="58" x2="269" y2="110"/><line class="link" x1="215" y1="58" x2="306" y2="110"/><line class="link" x1="250" y1="58" x2="195" y2="110"/><line class="link" x1="250" y1="58" x2="232" y2="110"/><line class="link" x1="250" y1="58" x2="269" y2="110"/><line class="link" x1="250" y1="58" x2="306" y2="110"/><line class="link" x1="285" y1="58" x2="195" y2="110"/><line class="link" x1="285" y1="58" x2="232" y2="110"/><line class="link" x1="285" y1="58" x2="269" y2="110"/><line class="link" x1="285" y1="58" x2="306" y2="110"/><circle class="inst" cx="215" cy="50" r="9"/><circle class="inst" cx="250" cy="50" r="9"/><circle class="inst" cx="285" cy="50" r="9"/><text class="mid" x="250" y="34">Institutions</text>
+<polygon class="grn" points="25,118 35,112 45,118"/><rect class="grn" x="26" y="119" width="3" height="8"/><rect class="grn" x="31" y="119" width="3" height="8"/><rect class="grn" x="36" y="119" width="3" height="8"/><rect class="grn" x="41" y="119" width="3" height="8"/><rect class="grn" x="25" y="127" width="20" height="3"/><polygon class="grn" points="60,118 70,112 80,118"/><rect class="grn" x="61" y="119" width="3" height="8"/><rect class="grn" x="66" y="119" width="3" height="8"/><rect class="grn" x="71" y="119" width="3" height="8"/><rect class="grn" x="76" y="119" width="3" height="8"/><rect class="grn" x="60" y="127" width="20" height="3"/><polygon class="grn" points="95,118 105,112 115,118"/><rect class="grn" x="96" y="119" width="3" height="8"/><rect class="grn" x="101" y="119" width="3" height="8"/><rect class="grn" x="106" y="119" width="3" height="8"/><rect class="grn" x="111" y="119" width="3" height="8"/><rect class="grn" x="95" y="127" width="20" height="3"/><polygon class="grn" points="130,118 140,112 150,118"/><rect class="grn" x="131" y="119" width="3" height="8"/><rect class="grn" x="136" y="119" width="3" height="8"/><rect class="grn" x="141" y="119" width="3" height="8"/><rect class="grn" x="146" y="119" width="3" height="8"/><rect class="grn" x="130" y="127" width="20" height="3"/><polygon class="grn" points="185,118 195,112 205,118"/><rect class="grn" x="186" y="119" width="3" height="8"/><rect class="grn" x="191" y="119" width="3" height="8"/><rect class="grn" x="196" y="119" width="3" height="8"/><rect class="grn" x="201" y="119" width="3" height="8"/><rect class="grn" x="185" y="127" width="20" height="3"/><polygon class="grn" points="222,118 232,112 242,118"/><rect class="grn" x="223" y="119" width="3" height="8"/><rect class="grn" x="228" y="119" width="3" height="8"/><rect class="grn" x="233" y="119" width="3" height="8"/><rect class="grn" x="238" y="119" width="3" height="8"/><rect class="grn" x="222" y="127" width="20" height="3"/><polygon class="grn" points="259,118 269,112 279,118"/><rect class="grn" x="260" y="119" width="3" height="8"/><rect class="grn" x="265" y="119" width="3" height="8"/><rect class="grn" x="270" y="119" width="3" height="8"/><rect class="grn" x="275" y="119" width="3" height="8"/><rect class="grn" x="259" y="127" width="20" height="3"/><polygon class="grn" points="296,118 306,112 316,118"/><rect class="grn" x="297" y="119" width="3" height="8"/><rect class="grn" x="302" y="119" width="3" height="8"/><rect class="grn" x="307" y="119" width="3" height="8"/><rect class="grn" x="312" y="119" width="3" height="8"/><rect class="grn" x="296" y="127" width="20" height="3"/>
+<path class="tmut" d="M66,136 h8 v8 h4 l-8,8 l-8,-8 h4 z"/>
+<path class="tacc" d="M191,136 h8 v8 h4 l-8,8 l-8,-8 h4 z"/><path class="tacc" d="M228,136 h8 v8 h4 l-8,8 l-8,-8 h4 z"/><path class="tacc" d="M265,136 h8 v8 h4 l-8,8 l-8,-8 h4 z"/><path class="tacc" d="M302,136 h8 v8 h4 l-8,8 l-8,-8 h4 z"/>
+<text class="mid" x="88" y="166">Bad days stay separate</text><text class="mid tacc b" x="250" y="166">Bad days hit together</text>
+<text class="numacc" x="30" y="202">+8.7% to +14%</text><text class="lab" x="168" y="202">tail risk comovement</text>
         </svg>
-        <figcaption><b>Figure 2.</b> Range across our two tail risk measures, relative to their sample means.</figcaption>
+        <figcaption><b>Figure 2.</b> Illustration. The range is for a one standard deviation increase in institutional ownership, across our two tail risk measures.</figcaption>
       </figure>
     </article>
 
@@ -394,21 +408,17 @@ section,.feat{scroll-margin-top:64px}
         <div class="links"><a href="https://doi.org/10.1111/1475-679x.12404">Journal</a></div>
       </div>
       <figure class="exhibit">
-        <p class="fig-title">Voluntary disclosure and capital raised in ICOs</p>
-        <svg viewBox="0 0 340 190" role="img" aria-label="Diagram. White paper, source code, and social media disclosures lead to more capital raised. The link is stronger with insider vesting and expert analyst scrutiny.">
-          <rect class="box" x="10" y="14" width="118" height="28"/><text class="lab" x="69" y="32" text-anchor="middle">White paper</text>
-          <rect class="box" x="10" y="52" width="118" height="28"/><text class="lab" x="69" y="70" text-anchor="middle">Source code</text>
-          <rect class="box" x="10" y="90" width="118" height="28"/><text class="lab" x="69" y="108" text-anchor="middle">Social media</text>
-          <path class="lacc" d="M134 66 H212"/><path class="lacc" d="M204 58 L214 66 L204 74"/>
-          <rect class="acc" x="222" y="42" width="108" height="48"/>
-          <text x="276" y="62" text-anchor="middle" style="fill:#fff;font-size:11px">More capital</text>
-          <text x="276" y="77" text-anchor="middle" style="fill:#fff;font-size:11px">raised</text>
-          <line class="lmut" x1="173" y1="72" x2="173" y2="140"/>
-          <rect class="soft" x="40" y="140" width="266" height="38"/>
-          <text class="lab" x="173" y="156" text-anchor="middle">Stronger with insider vesting restrictions</text>
-          <text class="lab" x="173" y="170" text-anchor="middle">and scrutiny from expert ICO analysts</text>
+        <p class="fig-title">Ventures that disclose more raise more capital</p>
+        <svg viewBox="0 34 340 172" role="img" aria-label="Illustration. A venture that discloses more raises more capital than one that discloses less. A one standard deviation increase in the disclosure index is associated with a 10 percent higher probability of raising funds. The link is stronger with insider vesting restrictions and expert analysts.">
+<ellipse class="coin" cx="70" cy="124" rx="26" ry="7"/><ellipse class="coin" cx="70" cy="115" rx="26" ry="7"/><ellipse class="coin" cx="70" cy="106" rx="26" ry="7"/><ellipse class="coin" cx="170" cy="124" rx="26" ry="7"/><ellipse class="coin" cx="170" cy="115" rx="26" ry="7"/><ellipse class="coin" cx="170" cy="106" rx="26" ry="7"/><ellipse class="coin" cx="170" cy="97" rx="26" ry="7"/><ellipse class="coin" cx="170" cy="88" rx="26" ry="7"/><ellipse class="coin" cx="170" cy="79" rx="26" ry="7"/><ellipse class="coin" cx="170" cy="70" rx="26" ry="7"/>
+<text class="lab mid" x="70" y="148">Discloses less</text><text class="lab b mid" x="170" y="148">Discloses more</text>
+<text class="numacc big" x="226" y="78">+10%</text><text class="lab" x="226" y="96">higher chance of</text><text class="lab" x="226" y="111">raising funds</text>
+<line class="ax" x1="20" y1="160" x2="320" y2="160"/>
+<text x="20" y="176">Stronger when the disclosure is credible</text>
+<rect class="grn" x="20" y="188" width="12" height="10" rx="1.5"/><path class="lgrn2" d="M22.5,188 v-3 a3.5,3.5 0 0 1 7,0 v3"/><text class="lab" x="38" y="197">Insider vesting</text>
+<circle class="lgrn2" cx="176" cy="191" r="5"/><line class="lgrn2" x1="180" y1="195" x2="185" y2="200"/><text class="lab" x="191" y="197">Expert analysts</text>
         </svg>
-        <figcaption><b>Figure 3.</b> A one standard deviation increase in our disclosure index is associated with a 10% higher probability of raising funds.</figcaption>
+        <figcaption><b>Figure 3.</b> Illustration. The 10% is for a one standard deviation increase in our disclosure index.</figcaption>
       </figure>
     </article>
 
@@ -422,18 +432,18 @@ section,.feat{scroll-margin-top:64px}
         <div class="links"><a href="https://doi.org/10.1016/j.jacceco.2021.101431">Journal</a></div>
       </div>
       <figure class="exhibit">
-        <p class="fig-title">What changes after auditors must report to bank regulators</p>
-        <table class="ex">
-          <thead><tr><th>Outcome</th><th>Change</th></tr></thead>
-          <tbody>
-            <tr><td>Bank risk (counterparty risk, credit spreads)</td><td class="down">▼ Lower</td></tr>
-            <tr><td>Problem loans</td><td class="down">▼ Lower</td></tr>
-            <tr><td>Loan growth</td><td class="down">▼ Lower</td></tr>
-            <tr><td>Profitability</td><td class="down">▼ Lower</td></tr>
-            <tr><td>Audit fees</td><td class="up">▲ Higher</td></tr>
-          </tbody>
-        </table>
-        <figcaption><b>Table 1.</b> Direction of the paper's main results.</figcaption>
+        <p class="fig-title">Safer banks, at a cost to shareholders</p>
+        <svg viewBox="0 0 340 206" role="img" aria-label="Illustration of a balance scale. On the benefit side, bank risk and problem loans fall. On the cost side, lending and profitability fall and audit fees rise.">
+<line class="axd2" x1="170" y1="38" x2="170" y2="118"/><polygon class="lite" points="170,112 152,134 188,134"/>
+<line class="axd2" x1="62" y1="44" x2="278" y2="44"/><circle class="tink" cx="170" cy="44" r="4"/>
+<line class="thin" x1="62" y1="44" x2="34" y2="82"/><line class="thin" x1="62" y1="44" x2="90" y2="82"/><path class="pan grnl" d="M26,82 Q62,104 98,82 z"/>
+<line class="thin" x1="278" y1="44" x2="250" y2="82"/><line class="thin" x1="278" y1="44" x2="306" y2="82"/><path class="pan accl" d="M242,82 Q278,104 314,82 z"/>
+<text class="lab b mid tgrn" x="62" y="26">Benefit</text><text class="lab b mid tacc" x="278" y="26">Cost</text>
+<text class="lab mid" x="62" y="124">Bank risk ▼</text><text class="lab mid" x="62" y="142">Problem loans ▼</text>
+<text class="lab mid" x="278" y="124">Lending ▼</text><text class="lab mid" x="278" y="142">Profitability ▼</text><text class="lab mid" x="278" y="160">Audit fees ▲</text>
+<text class="mid" x="170" y="192">After auditors must report to bank regulators</text>
+        </svg>
+        <figcaption><b>Figure 4.</b> Direction of the paper's main results.</figcaption>
       </figure>
     </article>
 
@@ -447,21 +457,17 @@ section,.feat{scroll-margin-top:64px}
         <div class="links"><a href="https://doi.org/10.2308/tar-2017-0018">Journal</a></div>
       </div>
       <figure class="exhibit">
-        <p class="fig-title">Price of a semiannual reporter around a peer's earnings news</p>
-        <svg viewBox="0 0 340 190" role="img" aria-label="Illustration. The price of a semiannual reporter jumps when a bellwether peer announces earnings in a quarter where the firm does not report, then reverses when the firm reports its own earnings.">
-          <line class="axd" x1="24" y1="150" x2="324" y2="150"/>
-          <line class="ax" x1="120" y1="24" x2="120" y2="150"/><line class="ax" x1="262" y1="24" x2="262" y2="150"/>
-          <path class="lmut" d="M24 112 H324"/>
-          <path class="lacc" d="M24 112 H120 L132 56 H262 L274 98 H324"/>
-          <text class="lab" x="120" y="18" text-anchor="middle">Peer bellwether reports</text>
-          <text class="lab" x="262" y="18" text-anchor="middle">Firm reports</text>
-          <text x="196" y="48" text-anchor="middle">Overreaction</text>
-          <text x="300" y="90" text-anchor="middle">Reversal</text>
-          <text x="72" y="166" text-anchor="middle">No own report</text>
-          <text x="191" y="166" text-anchor="middle">Non-reporting quarter</text>
-          <text x="24" y="182">Time →</text>
+        <p class="fig-title">When a firm is silent, its investors overreact to peers' news</p>
+        <svg viewBox="0 0 340 224" role="img" aria-label="Illustration. A U.S. bellwether reports every quarter and a semiannual firm reports twice a year. In quarters when the firm does not report, its stock price jumps on the peer's earnings news and then reverses when the firm reports its own earnings. Returns are almost twice as sensitive to peer news in non-reporting periods.">
+<rect class="soft" x="30" y="8" width="70" height="20"/><text class="lab mid" x="65" y="22">Q1</text><rect class="soft" x="100" y="8" width="70" height="20"/><text class="lab mid" x="135" y="22">Q2</text><rect class="soft" x="170" y="8" width="70" height="20"/><text class="lab mid" x="205" y="22">Q3</text><rect class="soft" x="240" y="8" width="70" height="20"/><text class="lab mid" x="275" y="22">Q4</text><text x="30" y="46">U.S. peer reports every quarter</text><circle class="grn" cx="65" cy="58" r="5"/><circle class="grn" cx="135" cy="58" r="5"/><circle class="grn" cx="205" cy="58" r="5"/><circle class="grn" cx="275" cy="58" r="5"/>
+<text x="30" y="80">The firm reports twice a year</text><circle class="acc" cx="135" cy="92" r="5"/><circle class="acc" cx="275" cy="92" r="5"/>
+<text class="lab b" x="30" y="118">Firm's stock price</text>
+<line class="lmut" x1="65" y1="130" x2="65" y2="184"/><line class="lmut" x1="135" y1="130" x2="135" y2="184"/>
+<path class="lacc" d="M30,180 H65 V146 H135 V168 H205 V138 H275 V160 H310"/>
+<text class="tacc b" x="71" y="141">Overreacts</text><text x="141" y="183">Reverses</text>
+<text class="numacc" x="30" y="214">≈2×</text><text class="lab" x="74" y="214">the reaction to peer news when silent</text>
         </svg>
-        <figcaption><b>Figure 4.</b> Illustration of the main finding. Not drawn to scale.</figcaption>
+        <figcaption><b>Figure 5.</b> Illustration of the main finding, not drawn to scale. Returns are almost twice as sensitive to bellwether news in non-reporting periods.</figcaption>
       </figure>
     </article>
 
@@ -475,17 +481,17 @@ section,.feat{scroll-margin-top:64px}
         <div class="links"><a href="https://doi.org/10.1007/s11142-016-9363-1">Journal</a></div>
       </div>
       <figure class="exhibit">
-        <p class="fig-title">Google Scholar citations of the review</p>
-        <svg viewBox="0 0 340 190" role="img" aria-label="Bar chart. 314 citations in July 2021 and 871 in December 2026.">
-          <line class="axd" x1="20" y1="165" x2="320" y2="165"/>
-          <rect class="grn" x="70" y="112.7" width="70" height="52.3"/>
-          <rect class="acc" x="200" y="19.8" width="70" height="145.2"/>
-          <text class="num" x="105" y="104" text-anchor="middle">314</text>
-          <text class="numacc" x="190" y="36" text-anchor="end">871</text>
-          <text x="105" y="182" text-anchor="middle">Jul 2021</text>
-          <text x="235" y="182" text-anchor="middle">Dec 2026</text>
+        <p class="fig-title">The most cited article in the journal, 2016 to 2020</p>
+        <svg viewBox="0 0 340 190" role="img" aria-label="Illustration. Ranked number one most cited article in the Review of Accounting Studies from 2016 to 2020. Google Scholar citations rose from 314 in July 2021 to 871 in December 2026.">
+<circle class="medal" cx="62" cy="52" r="34"/><text class="num big mid tacc" x="62" y="62">#1</text>
+<text class="lab b" x="112" y="38">Most cited article in</text><text class="lab b" x="112" y="55">Review of Accounting Studies</text><text x="112" y="72">2016 to 2020</text>
+<line class="ax" x1="30" y1="160" x2="310" y2="160"/>
+<path class="area" d="M44,160 L44,146 L296,108 L296,160 z"/><path class="lacc" d="M44,146 L296,108"/>
+<circle class="grn" cx="44" cy="146" r="4.5"/><circle class="acc" cx="296" cy="108" r="4.5"/>
+<text class="num" x="36" y="134">314</text><text class="numacc end" x="304" y="98">871</text>
+<text x="30" y="178">Jul 2021</text><text class="end" x="310" y="178">Dec 2026</text><text class="mid" x="170" y="178">Google Scholar citations</text>
         </svg>
-        <figcaption><b>Figure 5.</b> Source: Google Scholar.</figcaption>
+        <figcaption><b>Figure 6.</b> Citation counts from Google Scholar.</figcaption>
       </figure>
     </article>
 
@@ -498,17 +504,17 @@ section,.feat{scroll-margin-top:64px}
         <div class="links"><a href="https://doi.org/10.2308/accr-50317">Journal</a></div>
       </div>
       <figure class="exhibit">
-        <p class="fig-title">Increase in audit fees in the year of IFRS transition</p>
-        <svg viewBox="0 0 340 150" role="img" aria-label="Bar chart. Mean increase in audit fees of 23 percent, of which more than 8 percent is abnormal and IFRS-related.">
-          <line class="axd" x1="20" y1="20" x2="20" y2="124"/>
-          <rect class="grn" x="20" y="28" width="230" height="30"/>
-          <rect class="acc" x="20" y="84" width="80" height="30"/>
-          <text class="num" x="258" y="49">23%</text>
-          <text class="numacc" x="108" y="105">&gt;8%</text>
-          <text class="lab" x="20" y="74">Mean increase, all listed firms</text>
-          <text class="lab" x="20" y="132">Abnormal, IFRS-related increase</text>
+        <p class="fig-title">Audit fees jumped in the year firms moved to IFRS</p>
+        <svg viewBox="0 24 340 182" role="img" aria-label="Bar chart. Audit fees rose 23 percent on average in the IFRS transition year. More than 8 percentage points of the increase is abnormal and IFRS-related. Small firms paid disproportionately more.">
+<rect class="grn" x="30" y="60" width="64" height="100"/><rect class="grn" x="130" y="60" width="64" height="100"/>
+<rect class="lite" x="130" y="45" width="64" height="15"/><rect class="acc" x="130" y="37" width="64" height="8"/>
+<line class="ax" x1="20" y1="160" x2="204" y2="160"/><line class="lmut" x1="94" y1="60" x2="130" y2="60"/>
+<text class="lab mid" x="62" y="176">Year before</text><text class="lab mid" x="162" y="176">IFRS year</text>
+<text class="numacc big" x="208" y="52">+23%</text><text class="lab" x="208" y="70">audit fees, on</text><text class="lab" x="208" y="85">average</text>
+<rect class="acc" x="208" y="100" width="10" height="10"/><text class="lab" x="223" y="109">more than 8%</text><text class="lab" x="223" y="124">is IFRS-related</text>
+<text x="30" y="198">Small firms paid disproportionately more.</text>
         </svg>
-        <figcaption><b>Figure 6.</b> All publicly traded Australian companies.</figcaption>
+        <figcaption><b>Figure 7.</b> All publicly traded Australian companies.</figcaption>
       </figure>
     </article>
 
@@ -536,7 +542,7 @@ section,.feat{scroll-margin-top:64px}
             <li><span class="sw sw-us"></span>United States, where the premium was first documented</li>
             <li><span class="sw sw-non"></span>In our sample, not significant: China, South Korea, Taiwan, Canada, Malaysia, Hong Kong, India, Thailand, Sweden, Brazil, Denmark</li>
           </ul>
-          <figcaption><b>Figure 7.</b> Country-level estimates for the United States and the 20 countries with the most observations. Nine of the 20 show a positive and significant premium.</figcaption>
+          <figcaption><b>Figure 8.</b> Country-level estimates for the United States and the 20 countries with the most observations. Nine of the 20 show a positive and significant premium.</figcaption>
         </figure>
       </div>
       
@@ -563,14 +569,19 @@ section,.feat{scroll-margin-top:64px}
         <p class="facts">Weekly brand-level sales from about 50,000 stores</p>
       </div>
       <figure class="exhibit">
-        <p class="fig-title">Change in weekly sales after misconduct is revealed</p>
-        <svg viewBox="0 0 340 170" role="img" aria-label="Bar chart. No significant change in sales after most revelations, a decline of about 1.6 percent after highly visible events, and about 3 percent when close substitutes are available.">
-          <line class="axd" x1="20" y1="8" x2="20" y2="160"/>
-          <text class="lab" x="28" y="28">No significant change</text><text x="20" y="46">Most revelations</text>
-          <rect class="acc" x="20" y="60" width="128" height="20"/><text class="numacc" x="156" y="76">−1.6%</text><text x="20" y="94">Highly visible events</text>
-          <rect class="acc" x="20" y="108" width="240" height="20"/><text class="numacc" x="268" y="124">−3%</text><text x="20" y="142">Highly visible, with close substitutes</text>
+        <p class="fig-title">Shoppers rarely punish misconduct, and not for long</p>
+        <svg viewBox="0 0 340 178" role="img" aria-label="Illustration. Weekly sales do not change after most revelations of misconduct. After highly visible events sales fall about 1.6 percent and recover in about one month. The decline is about 3 percent when close substitutes are available.">
+<text class="lab b" x="30" y="16">Weekly sales</text>
+<line class="lmut" x1="96" y1="26" x2="96" y2="150"/><text x="102" y="34">Misconduct revealed</text>
+<line class="thin2" x1="30" y1="62" x2="310" y2="62"/>
+<path class="lacc" d="M30,62 H96 L124,108 L206,62 H310"/>
+<line class="lmut" x1="124" y1="108" x2="124" y2="146"/><circle class="tink" cx="124" cy="146" r="3.5"/>
+<text class="end" x="310" y="54">Most revelations: no change</text>
+<text class="numacc" x="150" y="112">−1.6%</text><text class="lab" x="204" y="112">visible events,</text><text class="lab" x="204" y="127">back in a month</text>
+<text class="num" x="134" y="152">−3%</text><text class="lab" x="172" y="152">with close substitutes</text>
+<text x="30" y="172">Time →</text>
         </svg>
-        <figcaption><b>Figure 8.</b> The decline after highly visible events lasts about one month.</figcaption>
+        <figcaption><b>Figure 9.</b> Illustration, not drawn to scale. The decline after highly visible events lasts about one month.</figcaption>
       </figure>
     </article>
 
@@ -583,14 +594,17 @@ section,.feat{scroll-margin-top:64px}
         <p class="facts">Hand-collected issuance data for 748 issuers · 2021 to 2024</p>
       </div>
       <figure class="exhibit">
-        <p class="fig-title">Share of firm-years with an audit</p>
-        <svg viewBox="0 0 340 130" role="img" aria-label="Grid of 100 squares, 12 filled. Only 12 percent of firm-years are audited.">
-          <g class="acc"><rect x="12" y="10" width="12" height="12"/><rect x="28" y="10" width="12" height="12"/><rect x="44" y="10" width="12" height="12"/><rect x="60" y="10" width="12" height="12"/><rect x="76" y="10" width="12" height="12"/><rect x="92" y="10" width="12" height="12"/><rect x="108" y="10" width="12" height="12"/><rect x="124" y="10" width="12" height="12"/><rect x="140" y="10" width="12" height="12"/><rect x="156" y="10" width="12" height="12"/><rect x="172" y="10" width="12" height="12"/><rect x="188" y="10" width="12" height="12"/></g>
-          <g class="soft" id="otc-rest"></g>
-          <text class="numacc" x="12" y="116">12%</text>
-          <text class="lab" x="58" y="115">of firm-years are audited</text>
+        <p class="fig-title">More disclosure brings in more cash, most of all with an audit</p>
+        <svg viewBox="0 0 340 204" role="img" aria-label="Illustration. Cash equity raised rises with disclosure. The line is steeper for audited issuers than for unaudited issuers. Only 12 percent of firm-years are audited.">
+<text class="lab b" x="34" y="16">Cash equity raised</text>
+<line class="axd" x1="34" y1="26" x2="34" y2="150"/><line class="axd" x1="34" y1="150" x2="310" y2="150"/>
+<path class="lgrn" d="M34,138 L300,108"/><path class="lacc" d="M34,134 L300,42"/>
+<circle class="acc" cx="300" cy="42" r="4"/><circle class="grn" cx="300" cy="108" r="4"/>
+<text class="lab b end tacc" x="292" y="34">Audited issuers</text><text class="lab end tgrn" x="292" y="138">Unaudited issuers</text>
+<text x="34" y="166">Less disclosure</text><text class="end" x="310" y="166">More disclosure →</text>
+<text class="numacc" x="34" y="196">12%</text><text class="lab" x="76" y="196">of firm-years are audited</text>
         </svg>
-        <figcaption><b>Figure 9.</b> Each square is one percent of firm-years.</figcaption>
+        <figcaption><b>Figure 10.</b> Illustration, not drawn to scale. The effect is concentrated in sales to outside investors.</figcaption>
       </figure>
     </article>
 
@@ -603,17 +617,19 @@ section,.feat{scroll-margin-top:64px}
         <p class="facts">557 funds · $37 billion of net assets by September 2026</p>
       </div>
       <figure class="exhibit">
-        <p class="fig-title">Annual cost of levered long single-stock ETFs, % of net assets</p>
-        <svg viewBox="0 0 340 150" role="img" aria-label="Bar chart. Return shortfall against benchmark of 11.74 percent a year compared with stated expenses of 1.09 percent.">
-          <line class="axd" x1="20" y1="20" x2="20" y2="124"/>
-          <rect class="acc" x="20" y="28" width="234.8" height="30"/>
-          <rect class="grn" x="20" y="84" width="21.8" height="30"/>
-          <text class="numacc" x="262" y="49">11.74%</text>
-          <text class="num" x="50" y="105">1.09%</text>
-          <text class="lab" x="20" y="74">Return shortfall against benchmark</text>
-          <text class="lab" x="20" y="132">Stated expenses in the fee table</text>
+        <p class="fig-title">The fee table shows the tip of the cost</p>
+        <svg viewBox="0 0 340 214" role="img" aria-label="Illustration of an iceberg. Above the waterline, stated expenses in the fee table are 1.09 percent a year. Below it, levered long single-stock ETFs return 11.74 percent of net assets a year less than a benchmark, mainly because swap financing costs are left out of the fee table.">
+<rect class="water" x="0" y="72" width="340" height="142"/>
+<polygon class="ice" points="150,72 160,40 170,52 180,34 192,72"/>
+<polygon class="iceu" points="118,72 218,72 252,112 236,166 192,198 140,190 100,150 94,106"/>
+<path class="wave" d="M0,72 q10,-5 20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0"/>
+<text x="14" y="30">What the fee</text><text x="14" y="45">table shows</text>
+<text class="num" x="204" y="44">1.09%</text><text class="lab" x="204" y="60">stated expenses</text>
+<text class="wht b mid" x="172" y="120">Swap financing</text><text class="wht mid" x="172" y="136">left out of the</text><text class="wht mid" x="172" y="152">fee table</text>
+<text class="numacc" x="262" y="134">11.74%</text><text class="lab" x="262" y="150">a year below</text><text class="lab" x="262" y="165">benchmark</text>
+<text x="14" y="100">What it</text><text x="14" y="115">costs</text>
         </svg>
-        <figcaption><b>Figure 10.</b> Benchmark built from the underlying stock and the risk-free rate.</figcaption>
+        <figcaption><b>Figure 11.</b> Illustration. Levered long funds. Benchmark built from the underlying stock and the risk-free rate.</figcaption>
       </figure>
     </article>
 
@@ -625,17 +641,18 @@ section,.feat{scroll-margin-top:64px}
         <p class="facts">U.S. listings · 2009 to 2020</p>
       </div>
       <figure class="exhibit">
-        <p class="fig-title">Cash to prior owners in large listings, % of market value</p>
-        <svg viewBox="0 0 340 150" role="img" aria-label="Bar chart. 53 percent for private equity sponsored firms and 7 percent for other large firms.">
-          <line class="axd" x1="20" y1="20" x2="20" y2="124"/>
-          <rect class="acc" x="20" y="28" width="238.5" height="30"/>
-          <rect class="grn" x="20" y="84" width="31.5" height="30"/>
-          <text class="numacc" x="266" y="49">53%</text>
-          <text class="num" x="60" y="105">7%</text>
-          <text class="lab" x="20" y="74">Private equity sponsored firms</text>
-          <text class="lab" x="20" y="132">Other large firms</text>
+        <p class="fig-title">Where the money goes when firms go public</p>
+        <svg viewBox="0 0 340 226" role="img" aria-label="Of the 783 billion dollars public investors paid, 47 percent went to prior owners and the rest to the firms. Among large listings, prior owners of private equity sponsored firms received cash equal to 53 percent of market value, compared with 7 percent for other large firms.">
+<text class="num big mid" x="170" y="26">$783 billion</text><text class="lab mid" x="170" y="43">paid by public investors</text>
+<path class="flowg" d="M150,50 C150,66 104,60 104,76"/><path class="flowa" d="M190,50 C190,66 244,60 244,76"/>
+<rect class="grn" x="30" y="76" width="148" height="24"/><rect class="acc" x="178" y="76" width="132" height="24"/>
+<text class="lab mid" x="104" y="116">53% to the firms</text><text class="lab b mid tacc" x="244" y="116">47% to prior owners</text>
+<line class="ax" x1="20" y1="130" x2="320" y2="130"/>
+<text x="30" y="146">Large listings: cash to prior owners, % of market value</text>
+<rect class="acc" x="30" y="154" width="212" height="18"/><text class="numacc" x="250" y="169">53%</text><text class="lab" x="30" y="186">Private equity sponsored</text>
+<rect class="grn" x="30" y="194" width="28" height="18"/><text class="num" x="66" y="209">7%</text><text class="lab" x="104" y="208">Other large firms</text>
         </svg>
-        <figcaption><b>Figure 11.</b> Large listings only.</figcaption>
+        <figcaption><b>Figure 12.</b> U.S. firms that listed between 2009 and 2020. Shares bought in the IPO and over the five years that followed. Large listings have $2 billion or more in assets.</figcaption>
       </figure>
     </article>
 
