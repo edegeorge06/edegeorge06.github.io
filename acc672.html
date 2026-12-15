@@ -341,6 +341,56 @@ svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(-
 .inst img{width:96px;height:96px;border-radius:50%;object-fit:cover}
 .inst p{margin:0}
 @media (max-width:860px){.cstats{grid-template-columns:repeat(2,minmax(0,1fr))}.cstats div:nth-child(3){padding-left:0;border-left:0}.cstats div:nth-child(n+3){border-top:1px solid var(--rule)}.cgrid{grid-template-columns:minmax(0,1fr);gap:14px}.nws{grid-template-columns:1fr}.wleg,.fit,.rsec,.ai3{grid-template-columns:1fr}.stl li{grid-template-columns:1fr;gap:4px}}
+
+/* hero report card, what you leave with, AI figure, closing band */
+.chero .hero-grid{align-items:center}
+.rc{background:#fff;border:1px solid var(--rule);border-top:5px solid var(--green);border-radius:4px;padding:20px 22px 16px;box-shadow:0 18px 40px -22px rgba(12,59,44,.45);transform:rotate(1.2deg)}
+.rc-top{display:flex;justify-content:space-between;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:8px}
+.rc-co{font-family:var(--display);font-weight:650;font-size:25px;margin:12px 0 10px}
+.rc-co b{font-family:var(--body);font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--green);background:#eef4f0;padding:3px 8px;border-radius:4px;margin-left:6px;vertical-align:middle}
+.rc-rec{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pills{display:flex;gap:6px}
+.pills i{font-style:normal;font-size:13px;font-weight:700;letter-spacing:.05em;padding:4px 12px;border-radius:999px;border:1.5px solid}
+.pills .buy{color:#1f6b45;border-color:#1f6b45;background:#e9f4ee}.pills .hold{color:#8a5a00;border-color:#c98a12;background:#fbf2df}.pills .sell{color:#a5321f;border-color:#a5321f;background:#fbeae6}
+.rc svg{display:block;width:100%;height:auto;margin:14px 0 6px}
+.rc .ax,.aifig .ax{stroke:#cfc9bf;stroke-width:1}.rc .gr{stroke:#eeeae3;stroke-width:1}
+.rc .px{fill:none;stroke:var(--green);stroke-width:2.5;stroke-linejoin:round}.rc .dotp{fill:var(--green)}
+.rc .val{stroke:var(--accent);stroke-width:2;stroke-dasharray:6 5}
+.rc .tv{font:600 11.5px var(--body);fill:var(--accent)}.rc .tp{font:11px var(--body);fill:var(--muted)}
+.rc-kv{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 0;border-top:1px solid var(--rule);padding-top:10px}
+.rc-kv dt{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.rc-kv dd{margin:2px 0 0;font-family:var(--display);font-size:17px;color:var(--accent)}
+.rc-cap{margin:12px 0 0;font-size:13.5px;color:var(--muted)}
+.lw{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule)}
+.lw li{padding:20px 24px 4px 0}
+.lw li+li{padding-left:24px;border-left:1px solid var(--rule)}
+.lw b{display:block;font-family:var(--display);font-weight:650;font-size:21px;line-height:1.2;color:var(--green)}
+.lw span{display:block;margin-top:6px;font-size:16px;color:var(--muted)}
+.aifig{margin:20px 0 0;max-width:620px}
+.aifig svg{display:block;width:100%;height:auto}
+.aifig .base{stroke:#8d857b;stroke-width:2.5;stroke-dasharray:7 6}
+.aifig .mine{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round}.aifig .minedot{fill:var(--accent)}
+.aifig .tb{font:600 13px var(--body);fill:#665d55}.aifig .tm{font:600 13px var(--body);fill:var(--accent)}.aifig .tx{font:12px var(--body);fill:var(--muted)}
+.aifig figcaption{font-size:14.5px;color:var(--muted);margin-top:6px}
+.cta{background:#0c3b2c;color:#fff;padding:52px 0}
+.cta .wrap{display:flex;gap:32px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta h2{color:#fff;margin:0 0 8px}
+.cta p{margin:0;max-width:56ch;color:rgba(255,255,255,.82)}
+.cta-btns{display:flex;gap:12px;flex-wrap:wrap}
+.cta-btns a{font-weight:600;font-size:16.5px;text-decoration:none;padding:12px 22px;border-radius:999px}
+.cta .b1{background:var(--accent);color:#fff}.cta .b1:hover{background:#fff;color:#0c3b2c}
+.cta .b2{border:1.5px solid rgba(255,255,255,.7);color:#fff}.cta .b2:hover{background:#fff;color:#0c3b2c}
+@media (max-width:860px){.rc{transform:none;max-width:420px}.lw{grid-template-columns:1fr}.lw li+li{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .bar nav{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;max-width:100%;padding-bottom:2px}}
+@media (prefers-reduced-motion: reduce){.rc{transform:none}}
+
+.roles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.roles li{border:1px solid var(--rule);border-top:3px solid var(--green);border-radius:0 0 8px 8px;padding:14px 16px 16px;background:#fff}
+.roles b{display:block;font-family:var(--display);font-weight:650;font-size:19px;line-height:1.2;margin-bottom:6px}
+.roles span{font-size:15.5px;color:var(--muted);line-height:1.5;display:block}
+@media (max-width:1000px){.roles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.chero .hero-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media (max-width:520px){.roles{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -352,6 +402,7 @@ svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(-
       <a href="#companies">Companies</a>
       <a href="#news">In class</a>
       <a href="#term">The term</a>
+      <a href="#careers">Careers</a>
       <a href="#fit">Who it is for</a>
       <a href="index.html">Home</a>
     </nav>
@@ -360,10 +411,36 @@ svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(-
 <main id="top">
 <div class="hero chero">
   <div class="wrap">
-    <p class="eyebrow">ACC 672 · Graduate course · University of Miami Business School</p>
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">ACC 672 · Graduate course · University of Miami Business School</p>
     <h1>Pick a real company. Value it in <em>real time</em>. Defend your call.</h1>
-    <p class="lede">Financial Statement Analysis (and Firm Valuation) teaches you to use a company&rsquo;s financial statements to work out what the business is worth. You learn how firms make money, how to read their accounting, how to forecast their financial statements, and how to turn those forecasts into a value per share.</p>
+    <p class="lede">Financial Statement Analysis (and Firm Valuation) teaches you to use a company&rsquo;s financial statements to work out what the business is worth. You learn how firms make money, how to read their accounting, how to forecast their financial statements, and how to turn those forecasts into a value per share. It is built for finance and accounting students alike.</p>
     <p class="lede">The course runs during third-quarter earnings season, so your company reports while you are valuing it. You follow it in the financial press, listen to its earnings call, and finish with a buy, hold or sell recommendation in a report written like an analyst&rsquo;s. From Fall 2027 you also critique an AI-generated forecast for your company before you build your own.</p>
+      </div>
+      <aside class="rc" aria-label="Illustration of the first page of a valuation report">
+        <div class="rc-top"><span>Equity research</span><span>ACC 672</span></div>
+        <div class="rc-co">Your company <b>TICKER</b></div>
+        <div class="rc-rec"><span>Recommendation</span><div class="pills"><i class="buy">Buy</i><i class="hold">Hold</i><i class="sell">Sell</i></div></div>
+        <svg viewBox="0 0 320 120" role="img" aria-label="A share price line over twelve months with a dashed line for your estimate of value">
+          <line x1="0" y1="100" x2="320" y2="100" class="ax"/><line x1="0" y1="60" x2="320" y2="60" class="gr"/><line x1="0" y1="20" x2="320" y2="20" class="gr"/>
+          <polyline class="px" points="0,82 22,78 44,84 66,70 88,74 110,62 132,68 154,55 176,64 198,58 220,66 242,52 264,60 286,48 320,56"/>
+          <circle cx="320" cy="56" r="4" class="dotp"/>
+          <line x1="0" y1="34" x2="320" y2="34" class="val"/>
+          <text x="4" y="28" class="tv">Your value per share</text><text x="4" y="114" class="tp">Share price, last 12 months</text>
+        </svg>
+        <dl class="rc-kv">
+          <div><dt>Value per share</dt><dd>You work it out</dd></div>
+          <div><dt>Upside or downside</dt><dd>You explain the gap</dd></div>
+        </dl>
+        <p class="rc-cap">Page one of the report you will write.</p>
+      </aside>
+    </div>
+    <ul class="lw">
+      <li><b>A finished analyst report</b><span>Twelve to fifteen pages on a company you chose, with your recommendation on page one.</span></li>
+      <li><b>A ten-year model you built</b><span>Sales by segment, full financial statements, and a value per share from two models.</span></li>
+      <li><b>A call you can defend</b><span>You will know where your number comes from, which makes for a strong interview answer.</span></li>
+    </ul>
   </div>
   <div class="tape" aria-hidden="true"><div class="tape-run"><span><b>COST</b>Costco</span><span><b>DIS</b>Disney</span><span><b>TSLA</b>Tesla</span><span><b>META</b>Meta</span><span><b>MSFT</b>Microsoft</span><span><b>AMZN</b>Amazon</span><span><b>NFLX</b>Netflix</span><span><b>PLTR</b>Palantir</span><span><b>UBER</b>Uber</span><span><b>KO</b>Coca-Cola</span><span><b>XOM</b>ExxonMobil</span><span><b>LULU</b>Lululemon</span><span><b>SHAK</b>Shake Shack</span><span><b>LUV</b>Southwest</span><span><b>ALK</b>Alaska Air</span><span><b>SONY</b>Sony</span><span><b>TSCO</b>Tractor Supply</span><span><b>BOOT</b>Boot Barn</span><span><b>CEG</b>Constellation Energy</span><span><b>COST</b>Costco</span><span><b>DIS</b>Disney</span><span><b>TSLA</b>Tesla</span><span><b>META</b>Meta</span><span><b>MSFT</b>Microsoft</span><span><b>AMZN</b>Amazon</span><span><b>NFLX</b>Netflix</span><span><b>PLTR</b>Palantir</span><span><b>UBER</b>Uber</span><span><b>KO</b>Coca-Cola</span><span><b>XOM</b>ExxonMobil</span><span><b>LULU</b>Lululemon</span><span><b>SHAK</b>Shake Shack</span><span><b>LUV</b>Southwest</span><span><b>ALK</b>Alaska Air</span><span><b>SONY</b>Sony</span><span><b>TSCO</b>Tractor Supply</span><span><b>BOOT</b>Boot Barn</span><span><b>CEG</b>Constellation Energy</span></div></div>
 </div>
@@ -393,6 +470,19 @@ svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(-
           <li><b>A critique table</b><p>For each key assumption in the AI forecast, you keep it or change it, and you cite the filing, earnings call or analyst estimate that backs you up. A short paragraph at the top sets out the three biggest problems and what fixing them does to revenue.</p></li>
           <li><b>Your first draft forecast</b><p>Sales by segment or key driver for ten years, consistent with your critique. You get feedback on it before the final report is due.</p></li>
         </ol>
+        <figure class="aifig">
+          <svg viewBox="0 0 560 190" role="img" aria-label="Illustration: an AI baseline whose sales growth stays flat for ten years, against a forecast whose growth fades to a steady state">
+            <line x1="46" y1="150" x2="540" y2="150" class="ax"/><line x1="46" y1="20" x2="46" y2="150" class="ax"/>
+            <line x1="46" y1="52" x2="540" y2="52" class="base"/>
+            <path d="M46 44 C 150 50, 250 80, 340 98 S 480 111, 540 112" class="mine"/>
+            <circle cx="540" cy="112" r="4.5" class="minedot"/>
+            <text x="536" y="44" text-anchor="end" class="tb">AI baseline: growth never fades</text>
+            <text x="536" y="136" text-anchor="end" class="tm">Your forecast: fades to a steady state</text>
+            <text x="46" y="170" class="tx">Year 1</text><text x="540" y="170" text-anchor="end" class="tx">Year 10</text>
+            <text x="14" y="88" class="tx" transform="rotate(-90 14 88)" text-anchor="middle">Sales growth</text>
+          </svg>
+          <figcaption>An illustration of one common problem. The AI forecast keeps growing at the same rate. Yours has to slow down, and you have to say why.</figcaption>
+        </figure>
         <p class="ai-why">An AI tool can now produce a sales forecast in seconds, so the value an analyst adds is knowing where that forecast is wrong and being able to prove it.</p>
         <p class="fine">We start this as a workshop in class. Your final report then shows how your forecast differs from the AI baseline and why.</p>
       </div>
@@ -432,13 +522,27 @@ svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(-
   </div>
 </section>
 
+<section id="careers">
+  <div class="wrap">
+    <div class="sec-head"><div class="sec-no">Part 5</div><div><h2>A finance course as much as an accounting one</h2><p class="sec-note">Valuation runs on financial statements. Each of these careers starts from the work you do in this course: read the filings, forecast the business, and put a number on it.</p></div></div>
+    <div class="cgrid"><div class="sec-no">Where it is used</div><div><ul class="roles"><li><b>Equity research</b><span>The final report is an analyst report: a thesis, a forecast, a value per share and a recommendation.</span></li><li><b>Investment banking</b><span>Pitches and deal valuations rest on the same discounted cash flow and comparables work you do here.</span></li><li><b>Private equity and venture</b><span>Deals are priced off forecasts. You learn to build one and to question someone else&rsquo;s.</span></li><li><b>Asset management</b><span>You learn to read what a share price already assumes about growth and risk, and to decide whether you agree.</span></li><li><b>Corporate finance</b><span>Budgets, capital projects and impairment tests use the same forecasting and discounting.</span></li><li><b>Credit and lending</b><span>Leverage, interest coverage and cash flow analysis tell you whether a borrower can pay.</span></li><li><b>Audit and valuation advisory</b><span>Fair value estimates and impairments are valuations, and someone has to challenge them.</span></li><li><b>Consulting and strategy</b><span>Understanding how a business makes money, and what drives its returns, is where every engagement starts.</span></li></ul></div></div>
+    <div class="cgrid" style="margin-top:36px"><div class="sec-no" style="color:var(--accent)">Working with AI</div>
+      <div class="ai">
+        <h3>When AI writes the first draft, someone has to check it</h3>
+        <p class="ai-lede" style="margin-bottom:0">AI tools can now draft a forecast, a model or a summary of an annual report in seconds. Someone still has to test it against the filings, find what it got wrong, and stand behind the number. Whichever of these careers you choose, expect that to be part of the job. The AI critique in this course is practice for it, on a real company, with your grade on the line.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="fit">
   <div class="wrap">
-    <div class="sec-head"><div class="sec-no">Part 5</div><div><h2>Who should take it, and what to expect</h2></div></div>
+    <div class="sec-head"><div class="sec-no">Part 6</div><div><h2>Who should take it, and what to expect</h2></div></div>
     <div class="cgrid"><div class="sec-no">Fit</div>
     <div class="fit">
       <div><h3>It suits you if</h3><ul>
         <li>You are heading into investment banking, equity research, private equity, consulting or corporate finance.</li>
+        <li>You are a finance student who wants to know where the numbers in a model come from, and when not to trust them.</li>
         <li>You are an accounting student who wants to see how the numbers are used after they are reported.</li>
         <li>You would like to finish the term with a complete valuation you can talk through in an interview.</li>
       </ul></div>
@@ -456,6 +560,18 @@ svg .flowg{stroke:var(--green);stroke-width:2;fill:none} svg .flowa{stroke:var(-
     </div>
   </div>
 </section>
+<div class="cta">
+  <div class="wrap">
+    <div>
+      <h2>Thinking about taking it?</h2>
+      <p>ACC 672 runs each fall. Read the project guide to see exactly what you would build, or send me a note with any questions.</p>
+    </div>
+    <div class="cta-btns">
+      <a class="b1" href="acc672-project-guide.pdf" target="_blank" rel="noopener">Read the project guide</a>
+      <a class="b2" href="mailto:edegeorge@miami.edu?subject=ACC%20672">Email Professor De George</a>
+    </div>
+  </div>
+</div>
 </main>
 <footer><div class="wrap">Emmanuel T. De George · ACC 672 · Updated December 2026</div></footer>
 <script data-goatcounter="https://etdegeorge.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
